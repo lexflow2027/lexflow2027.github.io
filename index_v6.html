@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="LEXFLOW 2027 - Workshop on Agentic Workflows for Human-AI Legal Reasoning." />
+    <title>LEXFLOW 2027 | ACM IUI Workshop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@5..72,500;5..72,600&display=swap" rel="stylesheet" />
+    <style>
+:root{--ink:#0a315c;--blue:#075cb8;--sky:#eaf5ff;--line:#bed9ed;--muted:#52708f}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fbfdff;color:var(--ink);font:16px/1.75 Manrope,Arial,sans-serif}p,li,dd{letter-spacing:.012em}.site-header{height:92px;position:fixed;z-index:20;inset:0 0 auto;display:flex;align-items:center;gap:20px;padding:0 max(32px,calc((100vw - 1380px)/2));background:rgba(251,253,255,.94);border-bottom:1px solid #d8e8f4;backdrop-filter:blur(14px)}.brand{display:flex;align-items:center;gap:9px;color:var(--ink);font-size:22px;font-weight:800;letter-spacing:-.07em;text-decoration:none;white-space:nowrap}.brand b{font:500 16px "DM Mono",monospace;letter-spacing:-.08em;color:var(--blue)}.mark{display:flex;gap:3px;align-items:center}.mark i{display:block;width:5px;height:17px;background:#0872c9;transform:skew(-18deg)}.mark i:nth-child(2){height:24px;background:#53aaf0}.mark i:nth-child(3){height:12px;background:#afd9fb}nav{display:flex;gap:25px;margin-left:auto}nav a{padding:7px 2px;border-bottom:2px solid transparent;color:var(--ink);font-size:16px;font-weight:800;letter-spacing:.05em;text-decoration:none;text-transform:uppercase;transition:color .18s,border-color .18s}nav a:hover,nav a.active{color:var(--blue)}nav a.active{border-color:var(--blue)}.iui-nav-link{padding:8px 11px;border:1px solid var(--line);color:var(--ink);font-size:16px;font-weight:700;letter-spacing:.01em;text-decoration:none;white-space:nowrap}.iui-nav-link span{margin-left:4px;color:var(--blue)}.hero{min-height:650px;position:relative;display:grid;place-items:center;overflow:hidden;margin-top:92px;color:#fff;background:linear-gradient(120deg,#062f60,#0960a8 55%,#1988cf)}.hero-grid{position:absolute;inset:0;opacity:.13;background-image:linear-gradient(#a9ddff 1px,transparent 1px),linear-gradient(90deg,#a9ddff 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(90deg,transparent,black 30%,black 70%,transparent)}.hero-content{position:relative;z-index:1;padding:82px 24px;text-align:center}.hero h1{margin:18px 0;font-size:clamp(65px,9vw,130px);line-height:.9;letter-spacing:-.085em}.hero h1 em{color:#b7e4ff;font:500 .76em Newsreader,serif;letter-spacing:-.08em}.subtitle{margin:0;font-size:clamp(20px,2vw,29px);line-height:1.32}.conference{max-width:840px;margin:34px auto;color:#d8efff;font-size:16px}.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.hero-actions a{padding:12px 17px;border:1px solid rgba(255,255,255,.8);border-radius:5px;color:#fff;font-size:16px;font-weight:700;text-decoration:none}.hero-actions a:hover{background:#fff;color:var(--blue)}.hero-actions span{margin-left:9px}.location{margin:23px 0 0;color:#e2f4ff;font:16px "DM Mono",monospace}.legal-lines{position:absolute;top:80px;width:220px;height:370px;opacity:.25}.legal-lines.left{left:4%}.legal-lines.right{right:4%;transform:scaleX(-1)}.legal-lines span{display:block;width:118px;height:118px;margin:22px;border:3px solid #b7e7ff;border-radius:50%}.legal-lines span:nth-child(2){width:180px;height:55px;margin-left:0;border-radius:50px}.section,.cfp-dates{max-width:1200px;margin:auto;padding:78px 28px;scroll-margin-top:70px}.section-label{margin:0;padding-top:13px;border-top:1px solid var(--line);color:var(--blue);font:16px "DM Mono",monospace;letter-spacing:.13em;text-transform:uppercase}.section h2,.cfp-copy h2,.dates-card h2{margin:16px 0 18px;font-size:clamp(32px,3.2vw,45px);line-height:1;letter-spacing:-.06em}.about{padding-bottom:38px}.about-lead{max-width:none;margin:0 0 24px;color:var(--muted);font-size:16px;line-height:1.78;letter-spacing:.018em}.about-grid{display:block;max-width:none}.copy{max-width:none;color:var(--muted);font-size:16px;line-height:1.9;letter-spacing:.023em}.about-grid .copy p{margin:0 0 16px}.workshop-includes{max-width:none;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}.includes-label{margin:0 0 12px;color:var(--ink);font-size:16px;font-weight:700}.workshop-includes ul{display:block;margin:0;padding:0;list-style:none}.workshop-includes li{width:100%;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.7}.cfp-dates{display:block}.cfp-copy{max-width:none}.cfp-copy>p{margin:0 0 17px;color:var(--muted);line-height:1.8}.submission-types{margin:28px 0;border-top:1px solid var(--line)}.submission-types p{margin:0;padding:15px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:16px}.submission-types strong{color:var(--ink)}.submit-button{display:inline-block;margin-top:12px;padding:12px 16px;border-radius:4px;background:var(--blue);color:#fff;font-size:16px;font-weight:800;text-decoration:none}.submit-button span{margin-left:10px}.dates-card{width:100%;max-width:none;margin-top:50px;padding:0;border:0;background:transparent;scroll-margin-top:112px}.dates-card .section-label{padding-top:13px}.dates-card h2{margin-top:17px}.dates-card dl{margin:0;border:0;background:transparent}.dates-card dl div{display:block;padding:16px 0;border-bottom:1px solid var(--line);text-align:left}.dates-card dt,.dates-card dd{display:inline;font-size:16px}.dates-card dt{font-weight:700}.dates-card dt::after{content:":"}.dates-card dd{margin-left:7px;color:var(--muted);font-family:"DM Mono",monospace}.timezone{margin-top:16px;color:var(--muted);font-size:16px}.topics{max-width:none;padding-left:max(28px,calc((100vw - 1144px)/2));padding-right:max(28px,calc((100vw - 1144px)/2));background:var(--sky);color:var(--ink)}.topics-intro{margin-top:-8px;color:var(--muted)}.topics ul{columns:2;gap:50px;margin:35px 0 0;padding:0;list-style:none}.topics li{position:relative;break-inside:avoid;padding:13px 0 13px 19px;border-bottom:1px solid #c5dceb;font-size:16px;line-height:1.68}.topics li::before{content:"";position:absolute;top:25px;left:0;width:6px;height:6px;border-radius:50%;background:var(--blue)}.people-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.person{min-height:390px;padding:26px;border:1px solid #d5e1eb;border-radius:10px;color:var(--ink);text-align:center;text-decoration:none;transition:transform .2s,box-shadow .2s}.person:hover{box-shadow:0 10px 25px rgba(7,92,184,.1);transform:translateY(-3px)}.person img,.photo-placeholder{display:block;width:124px;height:124px;margin:0 auto 26px;border-radius:50%;object-fit:cover;background:#e9f5ff}.photo-placeholder{display:grid;place-items:center;border:1px dashed #94c6eb;color:#6997ba;font:16px "DM Mono",monospace;text-transform:uppercase}.person-number{display:none}.person h3{margin:0;font-size:25px;letter-spacing:-.05em}.person h3 span{color:var(--blue);font-size:16px}.person p{margin:2px 0;color:var(--muted);font-size:16px}.person .person-bio{margin:15px 0 0;color:var(--muted);font-size:16px;line-height:1.7}.contact{min-height:0;padding:56px max(28px,calc((100vw - 1144px)/2));background:var(--sky);scroll-margin-top:70px}.contact .section-label{margin:0 0 20px}.contact>p:not(.section-label){margin:0 0 5px;color:var(--muted);font-size:16px}.contact a{border-bottom:1px solid;color:var(--blue);font-size:18px;font-weight:800;text-decoration:none}footer{display:flex;align-items:center;gap:13px;min-height:100px;padding:27px max(28px,calc((100vw - 1144px)/2));background:#062f60;color:#cfeaff;font-size:16px}footer p{margin:0}footer a{margin-left:auto;color:#cfeaff;font:16px "DM Mono",monospace;text-decoration:none}@media(max-width:1180px){.site-header{gap:15px}.site-header nav{gap:15px}.legal-lines{display:none}}@media(max-width:820px){.site-header{height:70px;padding:0 18px}.brand{font-size:19px}.site-header nav{display:none}.iui-nav-link{margin-left:auto}.hero{min-height:580px;margin-top:70px}.hero h1{font-size:70px}.subtitle{font-size:20px}.section,.cfp-dates{padding:58px 22px}.about{padding-bottom:36px}.topics{padding-left:22px;padding-right:22px}.topics ul{columns:1}.people-grid{gap:14px}.person{min-height:0}.contact{padding:56px 22px}}@media(max-width:600px){.hero-actions a{padding:10px 12px}.people-grid{grid-template-columns:1fr;gap:18px}.person img,.photo-placeholder{width:112px;height:112px;margin-bottom:18px}footer{display:block;padding:27px 22px}footer p{margin:15px 0}footer a{display:block}}
+
+
+      /* Section cards: keep the existing typography and site assets. */
+      main#top > section:not(.hero) {
+        box-sizing: border-box;
+        width: min(1180px, calc(100% - 64px));
+        max-width: 1180px;
+        margin: 24px auto;
+        scroll-margin-top: 100px;
+      }
+      main#top > section.section,
+      main#top > section.contact,
+      main#top > .cfp-dates > .cfp-copy,
+      main#top > .cfp-dates > .dates-card {
+        box-sizing: border-box;
+        background: #fff;
+        border: 1px solid #d7e2eb;
+        border-radius: 12px;
+        padding: clamp(24px, 4vw, 48px);
+        box-shadow: 0 3px 12px rgba(26, 55, 79, .035);
+        min-width: 0;
+      }
+      main#top > .hero { margin-bottom: 36px; }
+      main#top > .hero .location { margin-top: 24px; }
+      main#top > .cfp-dates {
+        display: grid;
+        grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+        align-items: start;
+        gap: 24px;
+        padding: 0;
+        border: 0;
+        background: transparent;
+      }
+      main#top > .cfp-dates > .dates-card {
+        width: 100%;
+        margin: 0;
+        color: #19384e;
+        scroll-margin-top: 100px;
+      }
+      main#top > .cfp-dates > .cfp-copy { width: 100%; margin: 0; }
+      main#top > .cfp-dates > .dates-card dd,
+      main#top > .cfp-dates > .dates-card dt,
+      main#top > .cfp-dates > .dates-card h2,
+      main#top > .cfp-dates > .dates-card .section-label { color: inherit; }
+      main#top > section.contact { color: #19384e; }
+      main#top > section.contact a,
+      main#top > section.contact p { color: inherit; overflow-wrap: anywhere; }
+      #after-acceptance .about-grid { align-items: start; gap: 24px; }
+      #after-acceptance .about-grid > .copy {
+        padding: 24px;
+        border: 1px solid #dce6ee;
+        border-radius: 8px;
+        background: #f8fbfd;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      #after-acceptance .about-grid > .copy > h3:first-child { margin-top: 0; }
+      #after-acceptance .about-grid > .copy ul { padding-left: 1.25em; }
+      #after-acceptance .submit-button { max-width: 100%; white-space: normal; }
+      main#top > section.contact { margin-bottom: 48px; }
+      @media (max-width: 820px) {
+        main#top > section:not(.hero) { width: calc(100% - 32px); margin: 16px auto; }
+        main#top > .cfp-dates { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+        #after-acceptance .about-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+        #after-acceptance .about-grid > .copy { padding: 18px; }
+      }
+      @media (max-width: 480px) {
+        main#top > section.section, main#top > section.contact,
+        main#top > .cfp-dates > .cfp-copy, main#top > .cfp-dates > .dates-card { padding: 20px; }
+      }
+    
+
+      /* Compact banner and smaller typography, layered over main.css. */
+      body { font-size: 14px; }
+      .site-header .brand { font-size: 18px; }
+      .site-header nav a, .site-header .iui-nav-link { font-size: 11px; }
+      main#top > section.hero {
+        box-sizing: border-box;
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 36px 24px 38px !important;
+        margin-bottom: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .hero .hero-content {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 1000px;
+        padding: 0 !important;
+        margin: 0 auto !important;
+        text-align: center;
+      }
+      .hero .hero-content h1 { font-size: clamp(38px, 5.5vw, 76px); line-height: 1.05; margin: 0 0 12px; }
+      .hero .hero-content h1 em { font-size: inherit; }
+      .hero .hero-content .subtitle { font-size: clamp(17px, 2.1vw, 26px); line-height: 1.25; margin: 0 0 12px; }
+      .hero .hero-content .conference { font-size: 13px; line-height: 1.5; margin: 0 auto; }
+      main#top > .hero .hero-content .location { font-size: 12px; line-height: 1.5; margin: 15px 0 0; }
+      main#top > section:not(.hero) { font-size: 14px; }
+      main#top > section:not(.hero) h2 { font-size: clamp(24px, 2.8vw, 34px); }
+      main#top > section:not(.hero) h3 { font-size: 17px; }
+      main#top > section:not(.hero) p,
+      main#top > section:not(.hero) li { font-size: 14px; line-height: 1.65; }
+      main#top > section:not(.hero) .section-label,
+      main#top > section:not(.hero) .includes-label,
+      main#top > section:not(.hero) .person-number { font-size: 11px; }
+      main#top > section:not(.hero) .lead { font-size: 17px; line-height: 1.55; }
+      main#top .dates-card dt { font-size: 12px; }
+      main#top .dates-card dd { font-size: 14px; }
+      main#top .dates-card h2 small { font-size: 12px; }
+      main#top .submit-button { font-size: 12px; }
+      main#top .person p, main#top .person .person-bio { font-size: 12px; line-height: 1.55; }
+      main#top .person h3 span, main#top .submit-button span { font-size: inherit; }
+      main#top .photo-placeholder { font-size: 16px; }
+      footer, footer p, footer a { font-size: 11px; }
+      @media (max-width: 600px) {
+        main#top > section.hero { padding: 28px 18px 30px !important; }
+        .hero .hero-content .conference { font-size: 12px; }
+        .hero .hero-content .location { font-size: 11px; }
+      }
+    
+
+/* Editorial refresh — LEXFLOW 2027 */
+:root{--ink:#172f4b;--blue:#315b9c;--muted:#49637e;--line:#e0e7f0;--sky:#f3f7fd;--accent-grad:linear-gradient(90deg,#e8b52c 0%,#e8b52c 48%,#2865bb 48%,#2865bb 100%);--header-h:72px}
+body{background:#f4f6fa;font-size:14px;line-height:1.7;letter-spacing:0;color:var(--ink)}
+p,li,dd{letter-spacing:0}
+.site-header{height:var(--header-h);gap:20px;padding:0 max(24px,calc((100vw - 1200px)/2));background:rgba(255,255,255,.97);border-color:#e0e6ef}
+.site-header nav{gap:clamp(8px,1.15vw,20px)}
+.site-header nav a{font-size:11px;letter-spacing:.025em;font-weight:700;text-transform:none;white-space:nowrap}
+.site-header .iui-nav-link{font-size:11px;border:0;padding:4px 0;color:#315b9c}
+.site-header .brand{font-size:19px}.brand b{font-size:13px}
+main#top > section.hero{margin-top:var(--header-h);min-height:350px!important;padding:65px 24px!important;margin-bottom:32px;background:radial-gradient(ellipse at 86% 10%,rgba(255,210,75,.15),transparent 50%),radial-gradient(ellipse at 13% 95%,rgba(84,154,215,.55),transparent 54%),linear-gradient(120deg,#172e55 2%,#294d83 54%,#164b93 100%)}
+.hero .hero-content h1{font-size:clamp(42px,5.5vw,76px);letter-spacing:-.07em;margin-bottom:16px}
+.hero .hero-content h1 em{color:#ffdc65;font-size:.85em}
+.hero .hero-content .subtitle{font-size:clamp(17px,2.1vw,25px);font-weight:500;margin-bottom:16px}
+.hero .hero-content .conference{color:#e1e8fb;max-width:680px}
+main#top > .hero .hero-content .location{margin-top:23px;color:#ffedaf;font-size:12px}
+.hero-grid{opacity:.10;background-size:64px 64px}.legal-lines{top:5%;opacity:.12}
+main#top > section:not(.hero){width:min(1120px,calc(100% - 64px));max-width:1120px;margin:22px auto;scroll-margin-top:calc(var(--header-h) + 20px)}
+main#top > section.section,main#top > section.contact,main#top > .cfp-dates > .cfp-copy,main#top > .cfp-dates > .dates-card{border:1px solid #e0e6ef;border-radius:15px;padding:clamp(26px,4vw,44px);box-shadow:0 3px 14px rgba(31,52,82,.035);background:#fff}
+main#top .section-label{display:flex;align-items:center;gap:9px;border:0;padding:0;margin:0 0 11px;color:#496482;font:700 11px/1.4 Manrope,Arial,sans-serif;letter-spacing:.13em}
+.section-label::before{content:"";height:8px;width:20px;border-radius:6px;background:var(--accent-grad);flex:none}
+main#top > section:not(.hero) h2{color:var(--ink);font-size:clamp(24px,2.6vw,32px);line-height:1.2;letter-spacing:-.045em;margin:0 0 18px}
+main#top > section:not(.hero) h3{color:var(--ink);font-size:16px;line-height:1.4;letter-spacing:-.018em}
+main#top > section:not(.hero) p,main#top > section:not(.hero) li{font-size:14px;line-height:1.75}
+main#top > section:not(.hero) .lead{font-size:16px;line-height:1.65;color:#314f70;margin-bottom:19px;font-weight:600}
+.copy,.cfp-copy>p{color:#49637e;letter-spacing:0}
+#about .about-grid{display:block}#about .about-grid .copy p{margin:0 0 14px}
+.research-themes{margin-top:28px;border-top:1px solid #e6ebf3;padding-top:23px}
+main#top .eyebrow{font-size:11px!important;letter-spacing:.12em;text-transform:uppercase;color:#496482;font-weight:800;margin:0 0 8px}
+.theme-intro{margin:0 0 15px;color:#49637e}
+.theme-list{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.theme-list li{display:grid;grid-template-columns:68px minmax(0,1fr);gap:18px;align-items:start;padding:15px 18px 15px 0;border-radius:10px}
+.theme-list li:nth-child(2){background:#edf4ff}.theme-list li:nth-child(1){background:#fff8e2}.theme-list li:nth-child(3){background:#f7faff}
+.theme-number{display:block;text-align:center;font-size:40px;line-height:1.05;font-weight:800;letter-spacing:-.065em;color:#a36c00;background:var(--accent-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-top:2px}
+.theme-list h3{margin:0 0 4px;font-size:16px!important}.theme-list p{margin:0;color:var(--muted)}
+.workshop-includes{margin-top:25px;padding-top:22px;border-top:1px solid #e6ebf3}
+main#top .includes-label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#496482;font-weight:800;margin-bottom:14px}
+.workshop-includes ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.workshop-includes li{border:0;border-left:3px solid #2865bb;background:#f5f8fc;border-radius:7px;padding:13px 15px;color:var(--muted)}
+.workshop-includes li:nth-child(1){border-color:#e4b632}.workshop-includes li:nth-child(3){border-color:#e4b632}
+.workshop-includes li strong{display:block;color:var(--ink);font-size:14px}
+.program-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:19px 0 22px}
+.program-facts>div{display:flex;flex-direction:column;justify-content:center;min-height:98px;padding:15px 19px;border:1px solid #ecdfae;border-radius:10px;background:#fff7df;color:#53677e;font-size:12px}
+.program-facts>div:nth-child(2){background:#eaf2ff;border-color:#d6e4f9}.program-facts>div:nth-child(3){background:#f2f7fd;border-color:#e0e9f7}
+.fact-number{font-size:30px;line-height:1.15;letter-spacing:-.055em;font-weight:800;color:#405b8b;margin-bottom:6px}
+#program .copy>p:last-child{margin-bottom:0}
+#after-acceptance .deadline-strip{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 16px;padding:13px 17px;background:linear-gradient(100deg,#fff0b9,#fff8e2);border-radius:8px;font-size:14px!important}
+.deadline-strip span{color:#7a5700;font-weight:600}.deadline-strip strong{color:#344c76}
+#after-acceptance .about-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+#after-acceptance .about-grid>.copy{padding:20px;border-color:#e4e9f3;border-radius:10px;background:#f8faff}
+#after-acceptance .about-grid>.copy:nth-child(2){background:#fffbef;border-color:#ebdfb7}
+#after-acceptance .copy h3{margin:20px 0 9px}#after-acceptance .copy p{margin:0 0 12px}#after-acceptance .copy ul{margin:10px 0 14px}
+a:not(.person):not(.brand):not(.submit-button):not(.iui-nav-link){text-underline-offset:3px}
+.copy a:not(.submit-button),.cfp-copy a:not(.submit-button){color:#315b9c;font-weight:600}
+main#top .submit-button{background:#355b93;border-radius:7px;padding:10px 14px;font-size:12px}main#top .submit-button:hover{background:#294775}
+main#top > .cfp-dates{grid-template-columns:minmax(0,2.5fr) minmax(0,1fr);gap:22px}
+main#top .closed-note{background:#fff8e2;border-left:3px solid #e4b632;border-radius:5px;padding:12px 14px}
+.submission-types{margin:22px 0;border:1px solid #e5eaf2;border-radius:9px;padding:0 16px;background:#f9fbfd}.submission-types p{border-color:#e4eaf2;padding:12px 0}.submission-types p:last-child{border:0}
+main#top > .cfp-dates > .dates-card{background:linear-gradient(155deg,#fff 35%,#f0f5fe);scroll-margin-top:calc(var(--header-h) + 20px)}
+.dates-card dl div{padding:13px 0;border-color:#e2e7f1}.dates-card dt,.dates-card dd{display:block}.dates-card dt::after{content:none}.dates-card dd{margin:3px 0 0;color:#506486!important;line-height:1.4}.dates-card dl div:nth-child(3){background:#fff1bf;border-radius:7px;border:0;padding:12px 10px;margin:8px -10px}.dates-card dl div:nth-child(3) dd{font-weight:600;color:#40558d!important}.dates-card dl div:last-child{border:0}
+.topics ul{gap:32px;margin-top:18px}.topics li{border-color:#e4e9f1;padding:10px 0 10px 17px}.topics li::before{top:20px;background:#b88a11}
+.people-grid{gap:15px}.person{min-height:0;padding:19px 16px 21px;border:1px solid #e1e7f0;border-radius:10px;background:linear-gradient(180deg,#f6f8fc 0%,#fff 55%)}
+.person img,.photo-placeholder{width:92px;height:92px;margin-bottom:14px;border:3px solid #fff;box-shadow:0 0 0 1px #dbe3f0}.pc-members .person img,.pc-members .photo-placeholder{width:82px;height:82px}
+main#top .person h3{font-size:17px;margin-bottom:4px}.person .person-bio{margin-top:9px}main#top .person p{font-size:12px;line-height:1.65}
+main#top > section.contact{margin-bottom:36px;background:linear-gradient(115deg,#fff,#edf4ff)}.contact a{font-size:14px}.contact .section-label{margin-bottom:12px}
+footer{min-height:78px;background:#1c3558;color:#e0e8f4}footer a{color:#e0e8f4}
+@media(max-width:1000px){:root{--header-h:100px}.site-header{display:grid;grid-template-columns:1fr auto;grid-template-rows:52px 48px;gap:0;padding:0 22px}.site-header nav{grid-column:1/-1;grid-row:2;display:flex;align-items:center;gap:17px;overflow-x:auto;margin:0;scrollbar-width:thin;height:100%}.site-header .iui-nav-link{grid-column:2;grid-row:1}.site-header .brand{grid-column:1;grid-row:1}.site-header nav a{flex:none}.legal-lines{display:none}}
+@media(max-width:820px){main#top > section:not(.hero){width:calc(100% - 32px);margin:16px auto}main#top > .cfp-dates{grid-template-columns:1fr;gap:16px}#after-acceptance .about-grid{grid-template-columns:1fr}.workshop-includes ul{grid-template-columns:1fr}.people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.topics ul{columns:1}}
+@media(max-width:600px){main#top > section.hero{min-height:305px!important;padding:40px 18px!important}.hero .hero-content .subtitle{font-size:17px}.hero .hero-content .conference{font-size:12px}.site-header{padding:0 16px}.theme-list li{grid-template-columns:48px minmax(0,1fr);gap:9px;padding:13px 12px 13px 0}.theme-number{font-size:30px}.theme-list h3{font-size:15px!important}.program-facts{gap:7px}.program-facts>div{min-height:85px;padding:10px 8px;font-size:11px}.fact-number{font-size:21px}.people-grid{grid-template-columns:1fr}.person img,.photo-placeholder{width:92px;height:92px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.person{transition:none}.person:hover{transform:none}}
+
+</style>
+  <style>
+/* LEXFLOW identity: keep the purple hero, use yellow-purple accents elsewhere. */
+:root{--ink:#1d2747;--blue:#4d56b8;--muted:#5f6687;--gold:#f1c43c;--gold-ink:#8b6613;--purple:#7b74d8;--purple-deep:#5f58b4;--purple-soft:#f4f0ff;--gold-soft:#fff7dc;--line:#e4e1f2;--sky:#faf9ff}
+main#top > section.hero{background:radial-gradient(ellipse at 84% 16%,rgba(164,145,255,.42),transparent 40%),linear-gradient(120deg,#15345f 0%,#275494 46%,#5d68c0 78%,#7c7bd8 100%)}
+.hero .hero-content h1 em{color:#d9d0ff}.hero-grid{opacity:.12}.legal-lines{opacity:.22}.legal-lines span{border-color:#dcc9ff}.legal-lines.right span{border-color:#fff0ae}
+.mark i{background:#5b60bf}.mark i:nth-child(2){background:#f0bf36}.mark i:nth-child(3){background:#b6afff}
+.section-label::before{background:linear-gradient(90deg,#f0bf36 0 45%,#796fd6 45% 100%)}
+.theme-list li:nth-child(1),.theme-list li:nth-child(3){background:linear-gradient(135deg,#fff8de 0%,#fffef4 100%)}.theme-list li:nth-child(2){background:linear-gradient(135deg,#f3efff 0%,#fbf9ff 100%)}
+.theme-list .theme-number{background:linear-gradient(135deg,#efc13b 0%,#8b79e6 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.workshop-includes li:nth-child(1),.workshop-includes li:nth-child(3){border-color:#efcf78;background:linear-gradient(135deg,#fff8e1,#fffef5)}.workshop-includes li:nth-child(2){border-color:#cfc4ff;background:linear-gradient(135deg,#f5f1ff,#fcfbff)}
+.program-facts>div:nth-child(1){background:linear-gradient(135deg,#fff7d9,#fffdf2);border-color:#ecd27d}.program-facts>div:nth-child(2){background:linear-gradient(135deg,#f2edff,#fbf9ff);border-color:#d9d1ff}.program-facts>div:nth-child(3){background:linear-gradient(135deg,#fff8e9,#f7f2ff);border-color:#eadfbe}.program-facts>div:nth-child(1) .fact-number{color:#88620a}.program-facts>div:nth-child(2) .fact-number{color:#6a62c7}.program-facts>div:nth-child(3) .fact-number{color:#8b6613}
+#after-acceptance .deadline-strip{background:linear-gradient(100deg,#fff1b8,#f6efff);border-left:4px solid #8a7ae4}.deadline-strip strong{color:#473f96}
+main#top .submit-button{background:linear-gradient(135deg,#6f68d4,#4d56b8);color:#fff}main#top .submit-button:hover{background:linear-gradient(135deg,#5f58b4,#434ca3)}
+main#top .copy a:not(.submit-button){color:#645dc8;font-weight:600}
+main#top .closed-note{background:linear-gradient(135deg,#fff8de,#f6efff);border-left:3px solid #a08ae6}
+.submission-types{background:linear-gradient(180deg,#fffef8 0%,#faf7ff 100%);border-color:#e8e2f5}.submission-types p{border-color:#ebe6f4}
+main#top > .cfp-dates > .dates-card{background:linear-gradient(155deg,#fff 25%,#f7f2ff 100%);scroll-margin-top:calc(var(--header-h) + 20px)}
+.dates-card dl div{padding:13px 0;border-color:#e8e3f4}.dates-card dl div:nth-child(3){background:linear-gradient(135deg,#fff1b8,#f7f0ff);border-radius:7px;border:0;padding:12px 10px;margin:8px -10px}.dates-card dl div:nth-child(3) dd{font-weight:600;color:#5f58b4!important}
+.topics li::before{background:#8b79e6}.topics{background:linear-gradient(180deg,#ffffff 0%,#fcfbff 100%)}
+.person{background:linear-gradient(180deg,#fcfbff 0%,#fff 52%);border-color:#e5e1f3}.person:hover{box-shadow:0 10px 24px rgba(113,95,201,.12)}.person img,.photo-placeholder{box-shadow:0 0 0 1px #e6e0f5}.person h3 span{color:#7a72d5}
+main#top > section.contact{margin-bottom:36px;background:linear-gradient(115deg,#fffef7,#f6f1ff)}.contact a{color:#665fc9}
+footer{background:#1b2449}
+</style>
+  <style>
+
+/* Final editorial treatment — restrained gold / lavender, original blue-purple hero. */
+:root {
+  --ink:#202c46; --muted:#485971; --blue:#58459a;
+  --line:#e6e3ed; --accent-grad:linear-gradient(112deg,#d5a126 0%,#b79564 35%,#8972cb 100%);
+  --accent-soft:linear-gradient(115deg,#fff9e8 0%,#fcfaf7 47%,#f4f0ff 100%);
+}
+body { background:#f6f7fa; }
+main#top > section.hero { background:radial-gradient(ellipse at 86% 10%,rgba(185,143,218,.38),transparent 50%),radial-gradient(ellipse at 13% 95%,rgba(84,154,215,.55),transparent 54%),linear-gradient(120deg,#172e55 2%,#294d83 54%,#4b5993 100%); }
+.hero .hero-content h1 em { color:#d9d0ff; }
+.hero .hero-content .conference { color:#e1e8fb; }
+main#top > .hero .hero-content .location { color:#e8e6fa; }
+.hero-grid {opacity:.10;}
+.legal-lines {opacity:.12;}
+.legal-lines span,.legal-lines.right span {border-color:#b7e7ff;}
+.site-header .brand b,.site-header .iui-nav-link {color:#554a91;}
+.site-header nav a.active {color:#554a91;border-color:#c3a049;}
+main#top > section.section, main#top > section.contact,
+main#top > .cfp-dates > .cfp-copy,main#top > .cfp-dates > .dates-card {
+  border:1px solid #e4e4ec; border-radius:13px; background:#fff;
+  box-shadow:0 3px 16px rgba(31,35,68,.025);
+}
+main#top .section-label {color:#605d79; font-weight:800; letter-spacing:.14em; margin-bottom:10px;}
+.section-label::before {width:24px;height:3px;border-radius:3px;background:var(--accent-grad);}
+main#top > section:not(.hero) h2 {letter-spacing:-.035em;}
+main#top > section:not(.hero) .lead {color:#34415a;}
+.copy,.cfp-copy>p {color:var(--muted);}
+.research-themes {margin-top:29px;padding-top:23px;border-top:1px solid var(--line);}
+main#top .eyebrow,main#top .includes-label {color:#5e567c;}
+.theme-intro {margin-bottom:6px;}
+.theme-list {gap:0;}
+.theme-list li:nth-child(n) {background:transparent;grid-template-columns:76px minmax(0,1fr);gap:18px;padding:22px 6px 22px 0;border-radius:0;border-bottom:1px solid var(--line);}
+.theme-list li:last-child {border-bottom:0;padding-bottom:7px;}
+.theme-list .theme-number {font-size:44px;font-weight:800;letter-spacing:-.075em;text-align:left;background:var(--accent-grad);background-clip:text;-webkit-background-clip:text;color:#8665b7;-webkit-text-fill-color:transparent;}
+.theme-list h3 {font-size:17px!important;line-height:1.4;margin-bottom:5px;}
+.theme-list p {color:var(--muted);max-width:820px;}
+.workshop-includes {border-top:1px solid var(--line);}
+.workshop-includes li:nth-child(n) {position:relative;background:#faf9fc;border:1px solid #eae7ef;border-radius:8px;padding:16px 15px 15px;}
+.workshop-includes li::before {content:"";display:block;width:26px;height:3px;border-radius:3px;background:var(--accent-grad);margin-bottom:11px;}
+.workshop-includes li strong {margin-bottom:5px;}
+.program-facts {gap:0;overflow:hidden;background:var(--accent-soft);border:1px solid #e9e3e9;border-radius:10px;}
+.program-facts>div:nth-child(n) {min-height:100px;border:0;border-radius:0;background:transparent;padding:18px 23px;color:#54576e;}
+.program-facts>div+div {border-left:1px solid #e6e1e8;}
+.program-facts>div:nth-child(n) .fact-number {color:#524387;font-weight:800;}
+.program-facts>div:nth-child(2) .fact-number {color:#8b651c;}
+#after-acceptance .deadline-strip {border:1px solid #e9dfd9;border-left:0;background:var(--accent-soft);padding:15px 19px;position:relative;overflow:hidden;}
+#after-acceptance .deadline-strip::before {content:"";width:3px;position:absolute;inset:0 auto 0 0;background:linear-gradient(180deg,#d5a126,#8972cb);}
+.deadline-strip span {color:#665e55;}
+.deadline-strip strong {color:#4d3d83;}
+#after-acceptance .about-grid {gap:22px;}
+#after-acceptance .about-grid>.copy:nth-child(n) {background:#fff;border-color:#e6e3ed;padding:22px;}
+#after-acceptance .copy h3 {color:var(--ink);}
+main#top .submit-button {background:#534486;color:white;box-shadow:0 2px 5px rgba(71,51,115,.12);}
+main#top .submit-button:hover {background:#42336f;}
+main#top .copy a:not(.submit-button),.cfp-copy a:not(.submit-button),.contact a {color:#58459a;}
+main#top .closed-note {background:#fbfaf5;border-left:3px solid #c3a049;border-radius:4px;}
+.submission-types {background:#faf9fc;border-color:#e8e5ee;}
+main#top > .cfp-dates > .dates-card {background:#fff;}
+.dates-card dl div {border-color:var(--line);}
+.dates-card dl div:nth-child(3) {background:var(--accent-soft);}
+.dates-card dl div:nth-child(3) dd {color:#514184!important;}
+.topics li {border-color:var(--line);}
+.topics li::before {background:linear-gradient(135deg,#d5a126,#8972cb);}
+.person {background:#fff;border-color:#e6e3ed;}
+.person:hover {box-shadow:0 6px 18px rgba(64,48,107,.08);}
+.person h3 span {color:#7763b0;}
+main#top > section.contact {background:var(--accent-soft);}
+footer {background:#242f50;}
+:focus-visible {outline:2px solid #8972cb;outline-offset:4px;}
+@media(max-width:600px){
+ .theme-list li:nth-child(n){grid-template-columns:46px minmax(0,1fr);gap:12px;padding:17px 0;}
+ .theme-list .theme-number{font-size:32px;}
+ .theme-list h3{font-size:15px!important;}
+ .program-facts>div:nth-child(n){min-height:83px;padding:10px 8px;font-size:11px;}
+ .program-facts>div:nth-child(n) .fact-number{font-size:21px;}
+ #after-acceptance .about-grid>.copy:nth-child(n){padding:17px;}
+}
+@media(forced-colors:active){.theme-list .theme-number{background:none;color:CanvasText;-webkit-text-fill-color:CanvasText;}}
+
+</style>
+  
+  <style>
+/* Program schedule and fuller dates card */
+.program-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 22px}.program-overview>div{padding:14px 16px;border:1px solid #e7e2ef;border-radius:10px;background:linear-gradient(115deg,#fff8e8 0%,#fcfbff 100%);display:flex;flex-direction:column;gap:4px;color:#5b647e;font-size:12px}.program-overview>div:nth-child(2){background:linear-gradient(115deg,#f6f2ff 0%,#fffdf5 100%)}.overview-number{font-size:28px;line-height:1.1;font-weight:800;letter-spacing:-.04em;color:#5c54b5}.program-overview>div:first-child .overview-number{color:#8b6613}.program-overview>div:last-child .overview-number{font-size:24px;color:#6f5fd0}
+.schedule-list{display:grid;gap:10px;margin-top:14px}.schedule-item{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}.schedule-item:last-child{border-bottom:1px solid var(--line)}.schedule-time{font:600 13px "DM Mono",monospace;color:#6d63bd;letter-spacing:-.01em;padding-top:2px}.schedule-body h3{margin:0 0 4px;font-size:15px!important;line-height:1.35;color:#26314f}.schedule-body p{margin:0;color:var(--muted);font-size:13px!important;line-height:1.65}
+.dates-note{margin-top:16px;padding:14px 15px;border-radius:10px;background:linear-gradient(115deg,#fff8e8 0%,#f6f0ff 100%);border:1px solid #e8e2ef;color:#536079;font-size:13px;line-height:1.6}.dates-note strong{color:#3e366f}
+@media(max-width:820px){.program-overview{grid-template-columns:1fr}.schedule-item{grid-template-columns:1fr;gap:6px}.schedule-time{padding-top:0}}
+  </style>
+
+  <style>
+@media (min-width:821px){main#top > .cfp-dates > .dates-card{padding-inline:clamp(18px,2vw,30px);overflow-wrap:anywhere;}}
+  </style>
+
+  <style>
+/* Compact program: preserve all eight activities and descriptions. */
+main#top > section#program{padding-block:clamp(22px,2.7vw,32px)}
+#program h2{margin-bottom:12px}
+#program .about-lead{margin-bottom:12px}
+#program .copy > p:first-child{margin:0 0 12px;line-height:1.55}
+#program .schedule-list{gap:0;margin-top:10px}
+#program .schedule-item{grid-template-columns:100px minmax(0,1fr);align-items:baseline;gap:12px;padding:9px 0}
+#program .schedule-time{padding-top:0;white-space:nowrap;font-weight:500}
+#program .schedule-body{display:grid;grid-template-columns:minmax(190px,.85fr) minmax(0,1.65fr);align-items:baseline;gap:14px}
+#program .schedule-body h3{margin:0;font-size:14px!important;line-height:1.45}
+#program .schedule-body p{margin:0;font-size:12.5px!important;line-height:1.5}
+@media(max-width:820px){
+  #program .schedule-item{grid-template-columns:88px minmax(0,1fr);gap:10px;padding:8px 0}
+  #program .schedule-body{display:block}
+  #program .schedule-body h3{margin-bottom:2px}
+  #program .schedule-time{font-size:12px}
+}
+@media(max-width:420px){
+  #program .schedule-item{grid-template-columns:minmax(0,1fr);gap:3px}
+}
+  </style>
+</head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="LEXFLOW 2027 home"><span class="mark"><i></i><i></i><i></i></span>LEXFLOW <b>2027</b></a>
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a><a href="#program">Program</a><a href="#after-acceptance">After Acceptance</a><a href="#cfp">CFP</a><a href="#dates">Dates</a><a href="#topics">Topics</a><a href="#organisers">Organisers</a><a href="#pc-members">Committee</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="iui-nav-link" href="https://iui.acm.org/2027/" target="_blank" rel="noreferrer">ACM IUI 2027 <span>↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="legal-lines left" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="legal-lines right" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="hero-content">
+          <h1>LEXFLOW <em>2027</em></h1>
+          <p class="subtitle">Workshop on Agentic Workflows for<br />Human-AI Legal Reasoning</p>
+          <p class="conference">Co-located with the 32nd International ACM Conference on Intelligent User Interfaces (ACM IUI 2027)</p>
+          <p class="location">Helsinki, Finland · February 8, 2027 · Half-day Workshop</p>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <p class="section-label">01 / About</p>
+        <h2>About the Workshop</h2>
+        <p class="lead about-lead">LEXFLOW 2027 explores how intelligent user interfaces can support people in understanding, supervising and steering agentic legal reasoning workflows.</p>
+        <div class="about-grid"><div class="copy"><p>As AI systems become increasingly embedded in legal research, drafting, compliance, fact verification and other forms of legal decision support, users no longer interact only with isolated model outputs. Legal work may unfold across multiple steps, tools, evidence sources, intermediate decisions and moments of human intervention - increasingly involving multiple specialised AI agents coordinating with one another.</p><p>Legal professionals remain responsible for evaluating evidence, interpreting uncertainty, identifying errors and deciding whether an AI-supported conclusion can be trusted or acted upon. Yet many current legal AI interfaces remain output-centred, offering limited visibility into task decomposition, consulted sources, intermediate choices, uncertainty, agent contributions or opportunities for meaningful human input.</p></div><div class="copy"><p>LEXFLOW asks how legal AI can move beyond producing answers towards supporting process-level supervision. We are interested in interaction mechanisms that make plans, evidence, provenance, uncertainty, intermediate reasoning, agent coordination and intervention points visible and actionable.</p><p>The workshop brings together researchers and practitioners from HCI, IUI, AI and Law, legal AI, Human-Centered AI and related communities. Through thematic paper presentations, discussion and collaborative exchange, we will work towards reusable design patterns, evaluation questions, workflow representations and a shared research agenda for legal AI that is more inspectable, steerable, verifiable, contestable and accountable.</p></div></div>
+        <div class="research-themes">
+          <p class="eyebrow">Research themes</p>
+          <p class="theme-intro">The workshop explores three overlapping themes:</p>
+          <ol class="theme-list">
+            <li><span class="theme-number" aria-hidden="true">01</span><div><h3>Evidence, Verification, and Provenance</h3><p>Making legal evidence, source attribution, and intermediate reasoning inspectable and verifiable through intelligent user interfaces.</p></div></li>
+            <li><span class="theme-number" aria-hidden="true">02</span><div><h3>Workflow Oversight and Accountability</h3><p>Supporting human supervision, meaningful intervention, uncertainty communication, and coordination across agentic legal workflows.</p></div></li>
+            <li><span class="theme-number" aria-hidden="true">03</span><div><h3>Human Agency and Professional Judgment</h3><p>Designing contestable and steerable legal AI that preserves human authority over consequential reasoning and decisions.</p></div></li>
+          </ol>
+        </div>
+        <div class="workshop-includes">
+          <p class="includes-label">Half-day workshop</p>
+          <ul>
+            <li><strong>Paper Presentations</strong> Presentations of accepted contributions on intelligent interfaces and agentic legal reasoning.</li>
+            <li><strong>Thematic Discussions</strong> Discussion of shared research challenges and opportunities for human-centered legal AI.</li>
+            <li><strong>Collaborative Exchange</strong> Exchange of perspectives and identification of opportunities for future research and collaboration.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section about" id="program">
+        <p class="section-label">02 / Program</p>
+        <h2>Workshop Program</h2>
+        <p class="lead about-lead">February 8, 2027 · Helsinki, Finland · Half-day workshop · Tentative 3.5-hour flow</p>
+        <div class="copy">
+          <p>The workshop will bring together accepted authors and participants for paper presentations, thematic discussion, and collaborative exchange. The schedule below is a tentative structure and may be adjusted slightly based on the final number of presenters and room arrangements.</p>
+          <div class="schedule-list" aria-label="Tentative workshop schedule">
+            <div class="schedule-item"><div class="schedule-time">0:00–0:10</div><div class="schedule-body"><h3>Welcome and opening remarks</h3><p>Introduction to LEXFLOW, workshop goals, and session structure.</p></div></div>
+            <div class="schedule-item"><div class="schedule-time">0:10–0:55</div><div class="schedule-body"><h3>Paper Session I</h3><p>Accepted paper presentations followed by a short Q&amp;A.</p></div></div>
+            <div class="schedule-item"><div class="schedule-time">0:55–1:15</div><div class="schedule-body"><h3>Thematic discussion I</h3><p>Shared discussion on emerging themes, challenges, and design questions.</p></div></div>
+            <div class="schedule-item"><div class="schedule-time">1:15–1:30</div><div class="schedule-body"><h3>Break</h3><p>Short coffee break and informal exchange.</p></div></div>
+            <div class="schedule-item"><div class="schedule-time">1:30–2:15</div><div class="schedule-body"><h3>Paper Session II</h3><p>Second set of accepted paper presentations followed by a short Q&amp;A.</p></div></div>
+            <div class="schedule-item"><div class="schedule-time">2:15–2:45</div><div class="schedule-body"><h3>Collaborative exchange</h3><p>Small-group discussion on design opportunities, evaluation questions, and future directions.</p></div></div>
+            <div class="schedule-item"><div class="schedule-time">2:45–3:10</div><div class="schedule-body"><h3>Group sharing and synthesis</h3><p>Groups report back and identify recurring patterns across discussions.</p></div></div>
+            <div class="schedule-item"><div class="schedule-time">3:10–3:30</div><div class="schedule-body"><h3>Closing discussion</h3><p>Wrap-up, research agenda, and opportunities for continued collaboration.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="after-acceptance">
+        <p class="section-label">03 / After acceptance</p>
+        <h2>After Acceptance</h2>
+        <p class="lead about-lead deadline-strip"><span>Camera-ready deadline</span><strong>December 21, 2026 · 23:59 AoE</strong></p>
+        <div class="about-grid">
+          <div class="copy">
+            <h3>Camera-Ready Submission</h3>
+            <p>Accepted authors should submit their revised, non-anonymous manuscript through EasyChair by the camera-ready deadline.</p>
+            <ul>
+              <li>Address the reviewers' comments.</li>
+              <li>Follow the latest ACM two-column conference paper template (sigconf).</li>
+              <li>Include author names, affiliations, and acknowledgments, where applicable.</li>
+              <li>Remove anonymization, review line numbers, and placeholder publication information.</li>
+            </ul>
+            <p><a href="https://www.acm.org/publications/proceedings-template" target="_blank" rel="noreferrer">ACM conference paper template ↗</a></p>
+            <a class="submit-button" href="https://easychair.org/conferences/?conf=lexflow2027" target="_blank" rel="noreferrer">Submit Camera-ready via EasyChair <span>↗</span></a>
+          </div>
+          <div class="copy">
+            <h3>Publication and Archiving</h3>
+            <p>LEXFLOW 2027 will follow a non-archival publication policy. Accepted workshop papers will not be included in formal proceedings. Authors may pursue future publication opportunities, subject to the policies of their intended venues.</p>
+            <h3>Registration and Participation</h3>
+            <p>At least one author of each accepted paper is expected to register for ACM IUI 2027, attend the workshop, and present their work.</p>
+            <p>Further details regarding the program and presentation guidelines will be communicated separately.</p>
+            <p><a href="https://iui.acm.org/2027/" target="_blank" rel="noreferrer">ACM IUI 2027 website ↗</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cfp-dates" id="cfp">
+        <div class="cfp-copy"><p class="section-label">04 / Call for papers</p><h2>Call for Papers</h2><p class="closed-note"><strong>Submissions are now closed.</strong> The original call for papers is retained below for reference.</p><p>We invited submissions that explore the design, development, evaluation, and use of intelligent interfaces for agentic legal reasoning workflows. We welcomed work from HCI, IUI, AI and Law, LegalTech, human-centered AI, and related communities, including empirical studies, system and interface designs, conceptual frameworks, position papers, and demonstrations.</p><p>Submissions were invited to address topics relevant to human oversight and interaction with AI-supported legal reasoning, such as process visibility, evidence provenance, verification, uncertainty communication, intervention and steering, multi-agent coordination, accountability, and responsible legal AI.</p><div class="submission-types"><p><strong>Submission Types</strong></p><p><strong>Short Papers — 5–9 pages</strong><br />We welcome position papers, early-stage research, conceptual contributions, design explorations, and work-in-progress that can stimulate discussion and collaboration at the workshop.</p><p><strong>Research Papers — 10+ pages</strong><br />We welcome mature research contributions, including empirical studies, system development and evaluation, theoretical or methodological work, and substantial investigations of human-AI interaction in legal reasoning workflows.</p><p><strong>Demo Papers — 5–9 pages</strong><br />We welcome demonstrations of interactive systems, prototypes, tools, or other technical artifacts related to intelligent legal interfaces and agentic legal workflows.</p></div></div>
+        <aside class="dates-card" id="dates"><p class="section-label">05 / Key dates</p><h2>Key Dates <small>(AoE)</small></h2><dl><div><dt>Submission deadline</dt><dd>November 15, 2026 (closed)</dd></div><div><dt>Notification</dt><dd>December 7, 2026</dd></div><div><dt>Camera-ready</dt><dd>December 21, 2026</dd></div><div><dt>Workshop day</dt><dd>February 8, 2027</dd></div><div><dt>Workshop format</dt><dd>Half-day workshop</dd></div><div><dt>Expected duration</dt><dd>Approximately 3.5 hours</dd></div></dl></aside>
+      </section>
+
+      <section class="section topics" id="topics">
+        <p class="section-label">06 / Topics</p>
+        <h2>List of Topics</h2>
+        <p class="topics-intro">Topics of interest include, but are not limited to:</p>
+        <ul>
+          <li>Agentic legal reasoning workflows</li><li>Human-AI legal reasoning and collaboration</li><li>Intelligent user interfaces for legal AI</li><li>Process-level supervision and human oversight</li><li>Inspectable and transparent reasoning processes</li><li>Steering and intervention in AI-assisted legal workflows</li><li>Evidence provenance and source verification</li><li>Uncertainty communication in legal AI</li><li>Contestability and correction of AI-supported reasoning</li><li>Accountability and responsibility in human-AI legal work</li><li>Multi-agent coordination in legal reasoning systems</li><li>Workflow decomposition, planning, and intermediate decisions</li><li>Interaction design for legal AI systems</li><li>Evaluation methods for agentic and intelligent legal interfaces</li><li>Reusable design patterns for human-centered legal AI</li>
+        </ul>
+      </section>
+
+      <section class="section organisers" id="organisers">
+        <p class="section-label">07 / Organisers</p>
+        <h2>Organisers</h2>
+        <div class="people-grid">
+          <a class="person" href="https://scholar.google.com/citations?user=hoK4mPYAAAAJ&hl=en" target="_blank" rel="noreferrer"><img src="Yuyao.JPG" alt="Yuyao Zhang" /><div><p class="person-number">02</p><h3>Yuyao Zhang <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Researching Human-AI Interaction, agentic AI, and intelligent interfaces for legal workflows.</p></div></a>
+          <a class="person yidan" href="https://scholar.google.com/citations?hl=en&user=P-Fq3w8AAAAJ" target="_blank" rel="noreferrer"><img src="yidan.jpg" alt="Yidan Huang" /><div><p class="person-number">03</p><h3>Yidan Huang <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Working on human-centered legal AI, legal reasoning, and GenAI-supported legal workflows.</p></div></a>
+          <a class="person" href="https://scholar.google.com/citations?user=4klHp4oAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="Chuxue.png" alt="Chuxue Cao" /><div><p class="person-number">04</p><h3>Chuxue Cao <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">LLM safety, alignment, formal reasoning, and legal safety evaluation.</p></div></a>
+          <a class="person" href="https://scholar.google.com/citations?user=FGtltRMAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="Yujin.png" alt="Yujin Zhou" /><div><p class="person-number">05</p><h3>Yujin Zhou <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">LLM agents and multi-agent systems for legal reasoning.</p></div></a>
+          <a class="person" href="https://scholar.google.com/citations?hl=en&user=kdFMa2gAAAAJ" target="_blank" rel="noreferrer"><img src="Guoying.jpg" alt="Guoying Lu" /><div><p class="person-number">06</p><h3>Guoying Lu <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Legal AI, reliable LLMs, and generative AI governance.</p></div></a>
+          <a class="person" href="https://scholar.google.com/citations?user=ootCmkEAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="sirui.jpeg" alt="Sirui Han" /><div><p class="person-number">01</p><h3>Sirui Han <span>↗</span></h3><p>Assistant Professor · HKUST</p><p class="person-bio">Working on AI, LegalTech, law and finance, and human-centered AI systems.</p></div></a>
+        </div>
+      </section>
+
+      <section class="section pc-members" id="pc-members">
+        <p class="section-label">08 / Program committee</p>
+        <h2>PC Members</h2>
+        <div class="people-grid">
+          <a class="person" href="https://scholar.google.com/citations?user=9x-Pe4AAAAAJ" target="_blank" rel="noreferrer"><img src="Raphael.jpg" alt="Rapael Kalandadze" /><div><h3>Rapael Kalandadze <span>↗</span></h3><p>Co-founder &amp; CTO · Wandero AI</p><p class="person-bio">Agentic workflows, multi-agent coordination, process-level supervision and intervention points.</p></div></a>
+          <a class="person"><div class="photo-placeholder" aria-label="Mehek Mandal photo placeholder">MM</div><div><h3>Mehek Mandal</h3><p>Founder · Traeco</p><p class="person-bio">Process-level visibility for agentic workflows.</p></div></a>
+          <article class="person"><img src="Bhaskar.JPG" alt="Bhaskar Gurram" /><div><h3>Bhaskar Gurram</h3><p>Computer Science, University of Cincinnati</p><p class="person-bio">Reliable document extraction and agent reliability.</p></div></article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact"><p class="section-label">09 / Contact</p><p>For sponsorship, collaborations, media, or questions, reach out to us: <a href="mailto:yzhang075@connect.ust.hk">yzhang075@connect.ust.hk</a></p></section>
+    </main>
+
+    <footer><span class="mark"><i></i><i></i><i></i></span><p>LEXFLOW 2027 · Workshop on Agentic Workflows for Human-AI Legal Reasoning</p><a href="#top">Back to top ↑</a></footer>
+    <script>
+      const sectionLinks = [...document.querySelectorAll('nav a[href^="#"]')];
+      const sections = sectionLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+      const setActive = id => sectionLinks.forEach(link => {
+        const active = link.getAttribute('href') === `#${id}`;
+        link.classList.toggle('active', active);
+        active ? link.setAttribute('aria-current', 'page') : link.removeAttribute('aria-current');
+      });
+      const observer = new IntersectionObserver(entries => {
+        const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (visible) setActive(visible.target.id);
+      }, { rootMargin: '-25% 0px -62% 0px', threshold: [0.05, 0.2, 0.5] });
+      sections.forEach(section => observer.observe(section));
+    </script>
+  </body>
+</html>

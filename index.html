@@ -343,12 +343,49 @@ main#top > section#program{padding-block:clamp(22px,2.7vw,32px)}
   #program .schedule-item{grid-template-columns:minmax(0,1fr);gap:3px}
 }
   </style>
+  <style>
+/* Dedicated faculty organizer column; all other sections remain unchanged. */
+#organisers .organizer-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.9fr);gap:20px;align-items:stretch}
+#organisers .faculty-organizer{display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0;padding:28px 18px;background:var(--accent-soft);border-color:#e5deec;position:relative}
+#organisers .faculty-organizer .faculty-label,#organisers .team-label{font:800 10px/1.5 Manrope,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#605d79;margin:0 0 14px}
+#organisers .faculty-organizer .faculty-label::after{content:"";display:block;width:26px;height:3px;margin:10px auto 0;border-radius:3px;background:var(--accent-grad)}
+#organisers .faculty-organizer img{width:116px;height:116px;margin:4px auto 18px}
+#organisers .faculty-organizer h3{font-size:20px;line-height:1.35}
+#organisers .faculty-organizer .person-bio{margin-top:13px}
+#organisers .organizer-team{min-width:0}
+#organisers .team-label{margin:0 0 10px}
+#organisers .organizer-team .people-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+#organisers .organizer-team .person{grid-column:span 2;min-width:0;padding:16px 12px 18px}
+#organisers .organizer-team .person:nth-child(4){grid-column:2 / span 2}
+#organisers .organizer-team .person:nth-child(5){grid-column:4 / span 2}
+#organisers .organizer-team .person img{width:82px;height:82px}
+@media(max-width:900px){#organisers .organizer-layout{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}#organisers .organizer-team .people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#organisers .organizer-team .person:nth-child(n){grid-column:auto}#organisers .organizer-team .person:last-child{grid-column:1/-1;width:calc(50% - 6px);justify-self:center}}
+@media(max-width:650px){#organisers .organizer-layout{grid-template-columns:minmax(0,1fr);gap:18px}#organisers .faculty-organizer{padding:22px 18px}#organisers .faculty-organizer img{width:100px;height:100px}}
+@media(max-width:420px){#organisers .organizer-team .people-grid{grid-template-columns:minmax(0,1fr)}#organisers .organizer-team .person:last-child{width:100%}}
+  </style>
+<style>
+
+/* Equal-height organizer columns and five-across PC cards. */
+#organisers .organizer-layout{grid-template-areas:"faculty-heading team-heading" "faculty-card team-grid";grid-template-rows:auto 1fr;column-gap:20px;row-gap:10px;align-items:stretch}
+#organisers .faculty-heading,#organisers .team-label{font:800 10px/1.5 Manrope,Arial,sans-serif!important;letter-spacing:.12em;text-transform:uppercase;color:#605d79;margin:0}
+#organisers .faculty-heading{grid-area:faculty-heading}
+#organisers .team-label{grid-area:team-heading}
+#organisers .faculty-organizer{grid-area:faculty-card;align-self:stretch;height:auto;min-height:0;box-sizing:border-box}
+#organisers .organizer-team{grid-area:team-grid;display:flex;flex-direction:column;min-height:0}
+#organisers .organizer-team .people-grid{flex:1}
+#pc-members .people-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:stretch}
+#pc-members .person{min-width:0;padding:17px 10px 18px;overflow-wrap:anywhere}
+#pc-members .person h3{font-size:15px;line-height:1.4}
+@media(max-width:900px){#pc-members .people-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){#organisers .organizer-layout{grid-template-areas:"faculty-heading" "faculty-card" "team-heading" "team-grid";grid-template-rows:auto auto auto auto;row-gap:10px}#organisers .team-label{margin-top:8px}#pc-members .people-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){#pc-members .people-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
   <body>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="LEXFLOW 2027 home"><span class="mark"><i></i><i></i><i></i></span>LEXFLOW <b>2027</b></a>
       <nav aria-label="Primary navigation">
-        <a href="#about">About</a><a href="#program">Program</a><a href="#after-acceptance">After Acceptance</a><a href="#cfp">CFP</a><a href="#dates">Dates</a><a href="#topics">Topics</a><a href="#organisers">Organisers</a><a href="#pc-members">Committee</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#program">Program</a><a href="#after-acceptance">After Acceptance</a><a href="#cfp">CFP</a><a href="#dates">Dates</a><a href="#topics">Topics</a><a href="#contact">Contact</a>
       </nav>
       <a class="iui-nav-link" href="https://iui.acm.org/2027/" target="_blank" rel="noreferrer">ACM IUI 2027 <span>↗</span></a>
     </header>
@@ -454,13 +491,19 @@ main#top > section#program{padding-block:clamp(22px,2.7vw,32px)}
       <section class="section organisers" id="organisers">
         <p class="section-label">07 / Organisers</p>
         <h2>Organisers</h2>
-        <div class="people-grid">
-          <a class="person" href="https://scholar.google.com/citations?user=hoK4mPYAAAAJ&hl=en" target="_blank" rel="noreferrer"><img src="Yuyao.JPG" alt="Yuyao Zhang" /><div><p class="person-number">02</p><h3>Yuyao Zhang <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Researching Human-AI Interaction, agentic AI, and intelligent interfaces for legal workflows.</p></div></a>
-          <a class="person yidan" href="https://scholar.google.com/citations?hl=en&user=P-Fq3w8AAAAJ" target="_blank" rel="noreferrer"><img src="yidan.jpg" alt="Yidan Huang" /><div><p class="person-number">03</p><h3>Yidan Huang <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Working on human-centered legal AI, legal reasoning, and GenAI-supported legal workflows.</p></div></a>
-          <a class="person" href="https://scholar.google.com/citations?user=4klHp4oAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="Chuxue.png" alt="Chuxue Cao" /><div><p class="person-number">04</p><h3>Chuxue Cao <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">LLM safety, alignment, formal reasoning, and legal safety evaluation.</p></div></a>
-          <a class="person" href="https://scholar.google.com/citations?user=FGtltRMAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="Yujin.png" alt="Yujin Zhou" /><div><p class="person-number">05</p><h3>Yujin Zhou <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">LLM agents and multi-agent systems for legal reasoning.</p></div></a>
-          <a class="person" href="https://scholar.google.com/citations?hl=en&user=kdFMa2gAAAAJ" target="_blank" rel="noreferrer"><img src="Guoying.jpg" alt="Guoying Lu" /><div><p class="person-number">06</p><h3>Guoying Lu <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Legal AI, reliable LLMs, and generative AI governance.</p></div></a>
-          <a class="person" href="https://scholar.google.com/citations?user=ootCmkEAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="sirui.jpeg" alt="Sirui Han" /><div><p class="person-number">01</p><h3>Sirui Han <span>↗</span></h3><p>Assistant Professor · HKUST</p><p class="person-bio">Working on AI, LegalTech, law and finance, and human-centered AI systems.</p></div></a>
+        <div class="organizer-layout">
+          <p class="faculty-heading">Faculty Organizer</p>
+          <p class="team-label">Organizing Team</p>
+          <a class="person faculty-organizer" href="https://scholar.google.com/citations?user=ootCmkEAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="sirui.jpeg" alt="Sirui Han" /><div><h3>Sirui Han <span>↗</span></h3><p>Assistant Professor · HKUST</p><p class="person-bio">Working on AI, LegalTech, law and finance, and human-centered AI systems.</p></div></a>
+          <div class="organizer-team">
+            <div class="people-grid">
+              <a class="person" href="https://scholar.google.com/citations?user=hoK4mPYAAAAJ&hl=en" target="_blank" rel="noreferrer"><img src="Yuyao.JPG" alt="Yuyao Zhang" /><div><p class="person-number">02</p><h3>Yuyao Zhang <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Researching Human-AI Interaction, agentic AI, and intelligent interfaces for legal workflows.</p></div></a>
+              <a class="person yidan" href="https://scholar.google.com/citations?hl=en&user=P-Fq3w8AAAAJ" target="_blank" rel="noreferrer"><img src="yidan.jpg" alt="Yidan Huang" /><div><p class="person-number">03</p><h3>Yidan Huang <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Working on human-centered legal AI, legal reasoning, and GenAI-supported legal workflows.</p></div></a>
+              <a class="person" href="https://scholar.google.com/citations?user=4klHp4oAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="Chuxue.png" alt="Chuxue Cao" /><div><p class="person-number">04</p><h3>Chuxue Cao <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">LLM safety, alignment, formal reasoning, and legal safety evaluation.</p></div></a>
+              <a class="person" href="https://scholar.google.com/citations?user=FGtltRMAAAAJ&hl=en&oi=ao" target="_blank" rel="noreferrer"><img src="Yujin.png" alt="Yujin Zhou" /><div><p class="person-number">05</p><h3>Yujin Zhou <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">LLM agents and multi-agent systems for legal reasoning.</p></div></a>
+              <a class="person" href="https://scholar.google.com/citations?hl=en&user=kdFMa2gAAAAJ" target="_blank" rel="noreferrer"><img src="Guoying.jpg" alt="Guoying Lu" /><div><p class="person-number">06</p><h3>Guoying Lu <span>↗</span></h3><p>PhD Student · HKUST</p><p class="person-bio">Legal AI, reliable LLMs, and generative AI governance.</p></div></a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -468,9 +511,11 @@ main#top > section#program{padding-block:clamp(22px,2.7vw,32px)}
         <p class="section-label">08 / Program committee</p>
         <h2>PC Members</h2>
         <div class="people-grid">
-          <a class="person" href="https://scholar.google.com/citations?user=9x-Pe4AAAAAJ" target="_blank" rel="noreferrer"><img src="Raphael.jpg" alt="Rapael Kalandadze" /><div><h3>Rapael Kalandadze <span>↗</span></h3><p>Co-founder &amp; CTO · Wandero AI</p><p class="person-bio">Agentic workflows, multi-agent coordination, process-level supervision and intervention points.</p></div></a>
-          <a class="person"><div class="photo-placeholder" aria-label="Mehek Mandal photo placeholder">MM</div><div><h3>Mehek Mandal</h3><p>Founder · Traeco</p><p class="person-bio">Process-level visibility for agentic workflows.</p></div></a>
-          <article class="person"><img src="Bhaskar.JPG" alt="Bhaskar Gurram" /><div><h3>Bhaskar Gurram</h3><p>Computer Science, University of Cincinnati</p><p class="person-bio">Reliable document extraction and agent reliability.</p></div></article>
+          <a class="person" href="https://scholar.google.com/citations?user=9x-Pe4AAAAAJ" target="_blank" rel="noreferrer"><img src="Raphael.jpg" alt="Rapael Kalandadze" /><div><h3>Rapael Kalandadze <span>↗</span></h3><p>Georgian Technical University</p><p class="person-bio">Agentic workflows, multi-agent coordination, process-level supervision and intervention points.</p></div></a>
+          <article class="person"><div class="photo-placeholder" aria-label="Mehek Mandal photo placeholder">MM</div><div><h3>Mehek Mandal</h3><p>Traeco</p><p class="person-bio">Process-level visibility for agentic workflows.</p></div></article>
+          <article class="person"><img src="Bhaskar.JPG" alt="Bhaskar Gurram" /><div><h3>Bhaskar Gurram</h3><p>Zasti Inc</p><p class="person-bio">Reliable document extraction and agent reliability.</p></div></article>
+          <article class="person"><div class="photo-placeholder" aria-label="Hrithik Sanyal photo placeholder">HS</div><div><h3>Hrithik Sanyal</h3><p>University of Michigan</p></div></article>
+          <article class="person"><div class="photo-placeholder" aria-label="Atem Aguer photo placeholder">AA</div><div><h3>Atem Aguer</h3><p>Stanford University</p></div></article>
         </div>
       </section>
 
